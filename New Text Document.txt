@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <title>আমার প্রোফাইল</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            color: #333;
+            padding: 20px;
+        }
+        .container {
+            background: white;
+            max-width: 700px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        img {
+            max-width: 150px;
+            border-radius: 50%;
+        }
+        h1 {
+            color: #0077cc;
+        }
+        ul {
+            line-height: 1.8;
+        }
+        a {
+            color: #0077cc;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>স্বাগতম, আমি রাহুল!</h1>
+        <img src="https://via.placeholder.com/150" alt="আমার ছবি">
+        <h2>আমার সম্পর্কে</h2>
+        <p>আমি একজন ওয়েব ডেভেলপমেন্ট শেখার আগ্রহী শিক্ষার্থী। আমি নতুন নতুন প্রযুক্তি জানতে ভালোবাসি।</p>
+
+        <h2>আমার প্রিয় বিষয়গুলো</h2>
+        <ul>
+            <li>ওয়েব ডিজাইন</li>
+            <li>HTML, CSS শেখা</li>
+            <li>ইংরেজি বই পড়া</li>
+            <li>ভিডিও এডিটিং</li>
+        </ul>
+
+        <h2>যোগাযোগ</h2>
+        <p>আমার সাথে যোগাযোগ করতে ইমেইল করো: <a href="mailto:rahul@email.com">rahul@email.com</a></p>
+    </div>
+</body>
+</html>
